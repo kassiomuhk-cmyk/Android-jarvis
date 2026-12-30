@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="24dp" android:gravity="center_horizontal"
+    android:background="#101820">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="JARVIS" android:textColor="#FFFFFF" android:textSize="30sp"
+        android:textStyle="bold" android:layout_marginBottom="20dp"/>
+    <Button android:id="@+id/btnListen" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Ativar / Ouvir"
+        android:minHeight="64dp" />
+    <Button android:id="@+id/btnStop" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Parar / Dormir"
+        android:minHeight="56dp" android:layout_marginTop="12dp"/>
+    <Switch android:id="@+id/switchActive" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Escuta ativa (repetir após responder)"
+        android:textColor="#FFFFFF" android:layout_marginTop="18dp"/>
+    <Button android:id="@+id/btnAccessibility" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Ativar serviço de captura"
+        android:layout_marginTop="12dp"/>
+    <Button android:id="@+id/btnBattery" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Configurações de bateria"
+        android:layout_marginTop="8dp"/>
+    <TextView android:id="@+id/txtLog" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="20dp"
+        android:text="Pronto. Toque em Ativar / Ouvir."
+        android:textColor="#DCE6EF" android:textSize="16sp"
+        android:background="#1C2A35" android:padding="16dp"/>
+</LinearLayout>

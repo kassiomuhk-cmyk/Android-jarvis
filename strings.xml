@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Jarvis</string>
+    <string name="accessibility_description">Permite que o Jarvis faça uma captura de tela quando você disser “Jarvis, clipe isso”.</string>
+</resources>
